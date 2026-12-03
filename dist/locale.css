@@ -1,0 +1,14 @@
+/* The secondary English labels already repeat the active heading in English. */
+html:lang(en) :is(.hero-eng, .mast h1 small, .mast h1 .slash, .config .panel-title small, .brief .panel-title small, .quick .panel-title small) {
+  display: none;
+}
+html:lang(en) .quick .mini-link {margin-left: auto}
+html:lang(en) .hero h2 {font-size: clamp(36px, 5vw, 80px); letter-spacing: -.035em; text-wrap: balance}
+html:lang(en) .map-choice strong {white-space: normal}
+html:lang(en) .levels button {letter-spacing: -.025em}
+@media (max-width: 530px) {
+  html:lang(en) .top nav {gap: 2px}
+  html:lang(en) .nav {font-size: 12px; letter-spacing: 0; padding-inline: 3px; gap: 3px}
+  html:lang(en) .map-choice strong {font-size: 10px; line-height: 1.1}
+  html:lang(en) .levels button {font-size: 11px}
+}

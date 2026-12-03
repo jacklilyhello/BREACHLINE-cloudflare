@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180" role="img" aria-labelledby="name">
+<title id="name">零号货场俯视图</title>
+<defs>
+  <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#82988c" opacity=".13" stroke-width=".7"/></pattern>
+  <pattern id="ribs" width=".85" height="1" patternUnits="userSpaceOnUse"><rect width=".85" height="1" fill="#50635a"/><path d="M.15 0v1" stroke="#718477" stroke-width=".15"/></pattern>
+  <pattern id="ribsAcross" width="1" height=".85" patternUnits="userSpaceOnUse"><rect width="1" height=".85" fill="#53645c"/><path d="M0 .15h1" stroke="#728578" stroke-width=".15"/></pattern>
+  <pattern id="crates" width="1.2" height="1.2" patternUnits="userSpaceOnUse"><rect width="1.2" height="1.2" fill="#72796a"/><path d="m0 0 1.2 1.2m-1.2 0L1.2 0" fill="none" stroke="#9b9f83" stroke-width=".12"/></pattern>
+  <pattern id="apron" width="2.1" height="2.1" patternUnits="userSpaceOnUse"><rect width="2.1" height="2.1" fill="#34443c"/><path d="M2.1 0H0v2.1" fill="none" stroke="#536256" stroke-width=".08"/></pattern>
+</defs>
+<rect width="360" height="180" fill="#202a25"/>
+<rect width="360" height="180" fill="url(#grid)"/>
+<g stroke="#8b998b" stroke-width=".8" opacity=".48"><path d="M15.6 22h4.8m-2.4 -2.4v4.8"/><path d="M320.6 25h4.8m-2.4 -2.4v4.8"/><path d="M25.6 150h4.8m-2.4 -2.4v4.8"/><path d="M322.6 130h4.8m-2.4 -2.4v4.8"/><path d="M340.6 166h4.8m-2.4 -2.4v4.8"/><path d="M7.6 96h4.8m-2.4 -2.4v4.8"/><path d="M288.6 79h4.8m-2.4 -2.4v4.8"/><path d="M64.6 58h4.8m-2.4 -2.4v4.8"/></g>
+<g transform="translate(179 90) rotate(-9) scale(4.52 3.16) translate(-21.5 -21.5)">
+  <rect x="-1.35" y="-1.35" width="45.7" height="45.7" fill="none" stroke="#849387" stroke-width=".13" stroke-dasharray=".6 .8"/>
+  <rect width="43" height="43" fill="url(#apron)"/>
+  <g fill="none" stroke-width=".23" stroke="#a8ad88" opacity=".58" stroke-dasharray="1.6 1.15">
+    <path d="M1.1 12.95h15.2v3.65h18.2M10.2 1v9.75M22.4 22.8v15.5M2 36.1h9v5.5M33.1 41.9V29.3h8.8"/>
+  </g>
+  <rect x="0" y="0" width="43" height="0.65" fill="#99aaa2" stroke="#bdc7b9" stroke-width=".18"/>
+  <rect x="0" y="42.35" width="43" height="0.65" fill="#99aaa2" stroke="#bdc7b9" stroke-width=".18"/>
+  <rect x="0" y="0.65" width="0.65" height="41.7" fill="#99aaa2" stroke="#bdc7b9" stroke-width=".18"/>
+  <rect x="42.35" y="0.65" width="0.65" height="41.7" fill="#99aaa2" stroke="#bdc7b9" stroke-width=".18"/>
+  <rect x="1.65" y="3" width="7" height="8" fill="#53665f" stroke="#a6b5a4" stroke-width=".18"/><rect x="2.18" y="3.53" width="5.94" height="6.94" fill="none" stroke="#8b9e91" stroke-width=".15"/><path d="M2.2 3.55l5.9 6.9m0 -6.9l-5.9 6.9" fill="none" stroke="#7a8c7f" stroke-width=".13"/>
+  <rect x="33.7" y="30.6" width="7.4" height="8" fill="#53665f" stroke="#a6b5a4" stroke-width=".18"/><rect x="34.23" y="31.13" width="6.34" height="6.94" fill="none" stroke="#8b9e91" stroke-width=".15"/><path d="M34.25 31.15l6.3 6.9m0 -6.9l-6.3 6.9" fill="none" stroke="#7a8c7f" stroke-width=".13"/>
+  <rect x="12.85" y="1.9" width="3.7" height="9.6" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/><rect x="12.85" y="1.9" width="3.7" height="9.6" fill="url(#ribsAcross)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="25.05" y="7.375" width="9.3" height="3.45" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="2.7" y="14.825" width="8.6" height="3.35" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="11.025" y="20.4" width="3.35" height="9" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/><rect x="11.025" y="20.4" width="3.35" height="9" fill="url(#ribsAcross)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="16.9" y="18.4" width="8.4" height="3.4" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="27.725" y="17.15" width="3.35" height="7.7" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/><rect x="27.725" y="17.15" width="3.35" height="7.7" fill="url(#ribsAcross)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="2.5" y="31.275" width="7.8" height="3.25" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="12.95" y="31.8" width="3.3" height="6.8" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/><rect x="12.95" y="31.8" width="3.3" height="6.8" fill="url(#ribsAcross)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="23.925" y="30.275" width="7.75" height="3.45" fill="url(#ribs)" stroke="#8d9f94" stroke-width=".18"/>
+  <rect x="19.825" y="4.15" width="2.15" height="2" fill="url(#crates)" stroke="#a9ac93" stroke-width=".18"/>
+  <rect x="35.65" y="4.4" width="3.1" height="3.8" fill="url(#crates)" stroke="#a9ac93" stroke-width=".18"/>
+  <rect x="3.35" y="22.075" width="2.5" height="2.25" fill="url(#crates)" stroke="#a9ac93" stroke-width=".18"/>
+  <rect x="16.925" y="21.95" width="2.75" height="2.1" fill="url(#crates)" stroke="#a9ac93" stroke-width=".18"/>
+  <rect x="37.375" y="21.15" width="2.75" height="3.5" fill="url(#crates)" stroke="#a9ac93" stroke-width=".18"/>
+  <rect x="29.85" y="37.325" width="2.3" height="2.55" fill="url(#crates)" stroke="#a9ac93" stroke-width=".18"/>
+  <rect x="18.05" y="11.825" width="3.7" height="0.95" fill="#6b7870" stroke="#94a399" stroke-width=".18"/>
+  <rect x="33.875" y="16.225" width="4.05" height="0.95" fill="#6b7870" stroke="#94a399" stroke-width=".18"/>
+  <rect x="18.1" y="28.475" width="1" height="3.55" fill="#6b7870" stroke="#94a399" stroke-width=".18"/>
+  <g transform="translate(23.6 13.3) scale(.82 1.17)" fill="#e8a66c"><circle r="2.2" fill="#613f29" stroke="#e6a26d" stroke-width=".23"/><path d="m-.86 1 .67-2.05h.38L.86 1H.44L.24.4h-.55l-.2.6zm.68-.98h.29L-.03-.5z" fill-rule="evenodd"/></g>
+  <g transform="translate(8.25 25.5) scale(.82 1.17)" fill="#9ed0bd"><circle r="2.2" fill="#354f45" stroke="#a8d3c0" stroke-width=".23"/><path d="M-.64-1.01h.83c.72 0 .89.77.43 1.03.62.26.38.99-.31.99h-.95zm.41.32v.53h.35c.42 0 .42-.53 0-.53zm0 .86v.52h.45c.4 0 .4-.52 0-.52z" fill-rule="evenodd"/></g>
+  <path d="m21.5 37.1-.73 1.45.73-.33.73.33z" fill="#d1d6bb" stroke="#263c30" stroke-width=".13"/>
+</g>
+<g fill="none" stroke="#a2b1a1" opacity=".77" stroke-width=".8"><path d="M324 36V24m-3.4 6.1L324 24l3.4 6.1z"/><path d="M20 163h25m-25-3v3m7-2v2m6-2v2m6-2v2m6-3v3"/></g>
+</svg>

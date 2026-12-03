@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111413">
+<title data-zh="裂线行动 BREACHLINE · 作战大厅">BREACHLINE · Match Lobby</title>
+<meta name="description" content="Play solo first-person skirmishes, timed target challenges and battle royale across five maps." data-zh-content="在五张战区地图中展开第一人称 3D 竞技对抗、限时挑战与吃鸡生存。">
+<link rel="icon" href="brand.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="hud.css"><link rel="stylesheet" href="leaderboard.css"><link rel="stylesheet" href="history.css"><link rel="stylesheet" href="locale.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 40 34"><path fill="currentColor" stroke="none" d="M10 2h12L10 24H0L10 2Zm16 0h13l-7 12h-9l-3 5h9l-8 13H8l12-22h2z"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M4 20h16M6 16v-5m6 5V5m6 11V9"/></symbol>
+<symbol id="keyboard" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h1m3 0h1m3 0h1m3 0h.2M6 12h1m3 0h1m3 0h1m3 0h.2M8 15h8"/></symbol>
+<symbol id="settings" viewBox="0 0 24 24"><path d="m10 3-.5 2-2 .9-1.9-.6-2 3.4L5 10.1v2.8l-1.4 1.4 2 3.5 1.9-.5 2 .9.5 2.1h4l.5-2.1 2-.9 1.9.5 2-3.5-1.4-1.4v-2.8l1.4-1.4-2-3.4-1.9.6-2-.9L14 3Z"/><circle cx="12" cy="11.7" r="3"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="m4 9 4 0 5-4v14l-5-4H4zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="m4 9 4 0 5-4v14l-5-4H4zM17 9l5 6m0-6-5 6"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h8m5 0h5M3 12h2m5 0h11M3 18h10m5 0h3"/><circle cx="13.5" cy="6" r="2"/><circle cx="7.5" cy="12" r="2"/><circle cx="15.5" cy="18" r="2"/></symbol>
+<symbol id="battle" viewBox="0 0 24 24"><path d="m3 3 5 1 11 12-3 3L4 8zM3 21l6-6m-4-2 6 6m2-12 3-3 5-1-1 5-3 3m-2 5 6 5m-8-2 6-6"/></symbol>
+<symbol id="survivor" viewBox="0 0 24 24"><path d="m12 2 8 3v5c0 5-3.2 8.8-8 12-4.8-3.2-8-7-8-12V5z"/><path d="m8 13 3-5 2 3 1-1 2 4H8z"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.6a.7.7 0 0 1 1-.6l14 8.4a.7.7 0 0 1 0 1.2L7 21a.7.7 0 0 1-1-.6z"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0z"/><circle cx="12" cy="10" r="2"/></symbol>
+<symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 7V3m-2 0h4M2 12v4m20-4v4m-14-4h1m6 0h1m-6 4h4"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 3v7H6m6 0h6"/></symbol>
+<symbol id="profile" viewBox="0 0 24 24"><path d="m4 9 8 5 8-5m-16 5 8 5 8-5M8 7l4-3 4 3-4 3z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="trophy" viewBox="0 0 24 24"><path d="M7 3h10v5c0 5-2 7-5 7s-5-2-5-7V3ZM7 5H3v3c0 2 2 4 5 4m9-7h4v3c0 2-2 4-5 4m-4 3v5m-5 1h10"/></symbol>
+</defs></svg>
+<div id="lobby">
+<header><div class="top inner">
+<a class="brand" href="#lobby" aria-label="BREACHLINE lobby" data-zh-aria-label="裂线行动 作战大厅"><svg><use href="#logo"/></svg><span>BREACHLINE</span></a>
+<nav aria-label="Main navigation" data-zh-aria-label="主导航"><button class="nav active" data-page="home" data-zh="作战大厅"><svg><use href="#cross"/></svg>Lobby</button><button class="nav" data-page="leaderboard" data-zh="排行榜"><svg><use href="#trophy"/></svg>Leaderboard</button><button class="nav" data-page="records" data-zh="战绩记录"><svg><use href="#chart"/></svg>Records</button><button class="nav" data-page="guide" data-zh="操作指南"><svg><use href="#keyboard"/></svg>Controls</button></nav>
+<div class="utilities"><button class="ico audio" aria-label="Mute sound" data-zh-aria-label="关闭音效" title="Mute sound" data-zh-title="关闭音效"><svg><use href="#volume"/></svg></button><button class="ico settings" aria-label="Game settings" data-zh-aria-label="游戏设置" title="Game settings" data-zh-title="游戏设置"><svg><use href="#settings"/></svg></button><i></i><button class="profile" data-page="records" aria-label="Open player records" data-zh-aria-label="打开战绩档案"><svg><use href="#profile"/></svg></button></div>
+</div></header>
+<main class="inner">
+<section id="home" class="page">
+<div class="mast"><div class="mast-left"><div class="overline" data-zh="作战中心"><b></b> OPERATIONS</div><h1 data-zh="作战大厅">Lobby<span class="slash"> // </span><small>LOBBY</small></h1></div><div class="status" data-zh="系统就绪"><i></i>System ready</div></div>
+<div class="layout">
+<section class="theater" aria-label="Select a map" data-zh-aria-label="选择战区"><article class="hero" aria-label="Depot Zero, an industrial arena" data-zh-aria-label="零号货场，日间工业竞技场">
+<div class="art"></div><div class="hshade"></div><div class="hero-top"><span class="zone-chip" data-zh="当前战区"><b></b> Active map</span><span class="map-id" data-zh="地图">MAP <strong id="map-count">01 / 05</strong></span></div>
+<div class="hero-copy"><div class="hero-kicker"><i></i><span id="hero-kicker">INDUSTRIAL YARD</span></div><h2 id="hero-name" data-zh="零号货场">Depot Zero</h2><div class="hero-eng" id="hero-english">DEPOT ZERO</div><div class="hero-tags"><span><svg><use href="#pin"/></svg><b id="hero-biome" data-zh="工业区">Industrial district</b></span><span data-zh="AI 对抗"><svg><use href="#bot"/></svg>AI opponents</span></div></div>
+<div class="hero-corner" aria-hidden="true"></div></article>
+<div id="map-picker" class="map-picker" role="group" aria-label="Available maps" data-zh-aria-label="可选地图"></div></section>
+<section class="panel config"><div class="panel-title"><svg><use href="#sliders"/></svg><h2 data-zh="对局配置">Match setup</h2><small>MATCH SETUP</small></div>
+<div class="config-body"><fieldset><legend data-zh="游戏模式">Game mode</legend><div class="modes"><button class="mode selected" data-mode="skirmish" aria-pressed="true"><span class="mode-icon"><svg><use href="#battle"/></svg></span><span class="choice-text"><strong data-zh="交火对抗">Skirmish</strong><small data-zh="5 分钟内抢先拿下 16 分">First to 16 in 5 minutes</small></span><i class="radio"></i></button>
+<button class="mode" data-mode="precision" aria-pressed="false"><span class="mode-icon"><svg><use href="#target"/></svg></span><span class="choice-text"><strong data-zh="限时标靶">Target Sprint</strong><small data-zh="计时淘汰 10 个标靶">Race to eliminate 10 targets</small></span><i class="radio"></i></button>
+<button class="mode" data-mode="royale" aria-pressed="false"><span class="mode-icon"><svg><use href="#survivor"/></svg></span><span class="choice-text"><strong data-zh="吃鸡生存">Battle Royale</strong><small data-zh="随机出生，生存到最后">Random starts. Last survivor wins.</small></span><i class="radio"></i></button></div></fieldset>
+<fieldset class="difficult"><legend data-zh="难度">Difficulty</legend><div class="levels"><button data-difficulty="easy" aria-pressed="false" data-zh="新兵">Rookie</button><button data-difficulty="normal" aria-pressed="true" data-zh="标准">Normal</button><button data-difficulty="hard" aria-pressed="false" data-zh="精英">Elite</button><button data-difficulty="expert" aria-pressed="false" data-zh="噩梦">Nightmare</button><button data-difficulty="hell" aria-pressed="false" data-zh="地狱">Hell</button></div></fieldset>
+<button id="start" class="primary" data-zh="开始行动"><svg class="play"><use href="#play"/></svg>Start match<svg class="forward"><use href="#arrow"/></svg></button></div></section>
+<section class="panel brief"><div class="panel-title"><svg><use href="#map"/></svg><h2 data-zh="战区简报">Map briefing</h2><small>FIELD INTEL</small></div><div class="brief-inner"><button id="map-open" class="map-thumb" title="View overhead map" data-zh-title="查看战区地图" aria-label="View overhead map" data-zh-aria-label="查看战区地图"><img src="map.svg" alt=""><span><svg><use href="#expand"/></svg></span></button><div class="brief-copy"><h3 id="brief-title" data-zh="交火对抗">Skirmish</h3><p id="brief-text" data-zh="5 分钟内率先拿下 16 分，时间到时领先者获胜。">First to 16 wins. After 5 minutes, the higher score wins.</p><div class="brief-tags"><span><svg><use href="#clock"/></svg><b id="time-limit">05:00</b></span><span><svg><use href="#trophy"/></svg><b id="goal" data-zh="16 分制">16 points</b></span></div></div></div></section>
+<section class="panel quick"><div class="panel-title"><svg><use href="#keyboard"/></svg><h2 data-zh="操作速查">Quick controls</h2><small>CONTROLS</small><button class="mini-link" data-page="guide" aria-label="View all controls" data-zh-aria-label="查看完整操作指南"><svg><use href="#chevron"/></svg></button></div>
+<div class="quick-grid"><div><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><b data-zh="移动">Move</b></div><div><span><kbd><svg><use href="#mouse"/></svg></kbd></span><b data-zh="射击">Fire</b></div><div><span><kbd>R</kbd></span><b data-zh="换弹">Reload</b></div><div><span><kbd>1–5</kbd></span><b data-zh="换武器">Switch</b></div><div><span><kbd>SPACE</kbd></span><b data-zh="跳跃">Jump</b></div><div><span><kbd>6</kbd></span><b data-zh="急救包">Medkit</b></div></div></section>
+</div></section>
+<section id="leaderboard" class="page alt-page" hidden>
+<div class="mast"><div><div class="overline" data-zh="排名"><b></b> LEADERBOARDS</div><h1 data-zh="排行榜">Leaderboard</h1></div></div>
+<div id="leaderboard-content"></div>
+</section>
+<section id="records" class="page alt-page" hidden><div class="mast"><div><div class="overline" data-zh="个人档案"><b></b> SERVICE RECORD</div><h1 data-zh="战绩记录">Records</h1></div><span class="status" id="record-status" aria-live="polite"><i></i><span data-zh="云端档案">Cloud profile</span></span></div><div id="records-content"></div></section>
+<section id="guide" class="page alt-page" hidden><div class="mast"><div><div class="overline" data-zh="训练手册"><b></b> FIELD MANUAL</div><h1 data-zh="操作指南">Controls</h1></div></div><div class="guide-panels"><article class="panel"><div class="panel-title"><svg><use href="#keyboard"/></svg><h2 data-zh="键盘与鼠标">Keyboard and mouse</h2></div><dl id="desktop-controls"></dl></article><article class="panel"><div class="panel-title"><svg><use href="#target"/></svg><h2 data-zh="触屏操作">Touch controls</h2></div><dl id="touch-controls"></dl></article></div><button class="back-lobby" data-page="home" data-zh="返回大厅">Back to lobby <svg><use href="#arrow"/></svg></button></section>
+</main><footer class="inner"><div><svg><use href="#logo"/></svg><b>BREACHLINE</b><i></i><span data-zh="裂线行动">Browser edition</span></div><span class="version" data-zh="网页客户端">WEB CLIENT <b>/</b> V3.2</span></footer>
+</div>
+<section id="match" hidden aria-label="Match" data-zh-aria-label="对局"><canvas id="arena" tabindex="0" aria-label="First-person arena" data-zh-aria-label="第一人称竞技场"></canvas><div id="hud"></div></section>
+<dialog id="dialog"><div class="modal" id="modal-content"></div></dialog>
+<script src="i18n.js"></script><script src="world.js"></script><script src="renderer.js"></script><script src="sound.js"></script><script src="game.js"></script><script src="hud.js"></script><script src="records.js"></script><script src="record-ui.js"></script><script src="leaderboard.js"></script><script src="history.js"></script><script src="app.js"></script>
+</body></html>
